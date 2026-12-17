@@ -1,15 +1,15 @@
 <div align="center">
 
-# Hi, I'm Vivek
+# Hi, I'm Vivek Yadav
 
-### Full-Stack Software Engineer · Data Engineer · AI Evaluation Specialist
+### ML Engineer · LLM & Agentic AI Evaluation · Full-Stack Engineer
 
-*Designing modular web platforms, automated CI/CD pipelines, and deterministic LLM evaluation systems.*
+**Building production LLM pipelines, deterministic evaluation harnesses, and scalable full-stack platforms.**
 
 [![GitHub](https://img.shields.io/badge/GitHub-v--5868-181717?style=flat-square&logo=github)](https://github.com/v-5868)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/vivek-yadav-a15708184/)
-[![Location](https://img.shields.io/badge/Location-Noida%2C%20India-4B5563?style=flat-square)]()
-[![Status](https://img.shields.io/badge/Open%20to-Remote%20Engineering%20%26%20AI%20Eval-10B981?style=flat-square)]()
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/V-i-v-e-k_Y-a-d-a-v/)
+[![Email](https://img.shields.io/badge/Email-vivekyadav357951%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:vivekyadav357951@gmail.com)
 
 </div>
 
@@ -17,38 +17,50 @@
 
 ### At a Glance
 
-- **4+ years** building and maintaining production web apps, data pipelines, and cloud infrastructure (`Python`, `TypeScript`, `JavaScript`, `Java`, `React`, `Node.js`, `MongoDB`, `Docker`).
-- **Release velocity:** Built automated CI/CD workflows across **10+ services** at Alpenglow Technologies, cutting release cycles from **2 days down to 4 hours**.
-- **AI evaluation:** Completed contract work on the **Turing Alibaba APAC OS World Project** (Jan 2026), documenting recurring model failure patterns and structured evaluation workflows.
-- **Engineering rigor:** Strong focus on clean modular architecture, strict data validation, deterministic test coverage, and peer code reviews.
-- **Algorithmic fluency:** Active competitive programmer on **Codeforces** (`Python` & `JavaScript`).
+- **5+ years** of experience across Python, LLM evaluation, RAG pipelines, and full-stack development.
+- **Scale & reliability:** Built a production OpenAI GPT API pipeline handling **200+ concurrent requests at 99%+ reliability** with rate limiting, retries, and response validation.
+- **Velocity & security:** Shipped **10+ production applications** and **20+ microservices** at Alpenglow Technologies; cut release cycles from **2 days to 4 hours** via GitHub Actions CI/CD, improved MongoDB/PostgreSQL query performance by **45%**, and eliminated critical audit vulnerabilities with JWT & OAuth 2.0 across 3 apps.
+- **AI & data quality:** Evaluated LLM/agentic workflows with **LangChain, LangGraph, and RAGAS** at Turing, audited Japanese AI personalization outputs, and delivered **98%+ dataset accuracy** on Alibaba's APAC OS World project (500+ UI elements annotated).
+
+---
+
+### Experience
+
+| Role | Organization | Period | Key Impact |
+| :--- | :--- | :--- | :--- |
+| **ML Engineer – LLM & Agentic Workflow Evaluations (DR-1105)** | **Turing** | Nov 2026 – Dec 2026 | Evaluate AI agents and agentic workflows using Python, LangChain, LangGraph, and RAGAS; tune RAG pipelines/prompts and analyze agent failure modes. |
+| **AI Quality Analyst (Personalization) – Japanese** | **Turing** | Sep 2026 – Oct 2026 | Audited personalized Japanese AI responses for factual accuracy, relevance, fluency, and cultural appropriateness against strict guidelines. |
+| **AI Data Refinement Specialist – Forward Deployed Contributor** | **Turing (Alibaba APAC OS World Project)** | Dec 2025 – Feb 2026 | Annotated 500+ UI elements, designed taxonomy/labeling frameworks, and achieved **98%+ data accuracy** with multi-stage validation workflows. |
+| **Full Stack Engineer – AI Systems & Production Infrastructure** | **Alpenglow Technologies Pvt. Ltd.** | Jan 2021 – Jan 2025 | Shipped 10+ MERN apps and 20+ REST microservices on GCP; built OpenAI GPT pipeline (200+ concurrent reqs, 99%+ reliability); cut release cycles from 2 days to 4 hours; improved DB queries by 45%; conducted 100+ code reviews. |
 
 ---
 
 ### Featured Projects
 
-| Repository | Stack | Overview |
+| Project | Stack | Overview |
 | :--- | :--- | :--- |
 | **[`mini-rag-pipeline`](https://github.com/v-5868/mini-rag-pipeline)** | `Python` · `FAISS` · `RAG` · `LLM Eval` | Compares fixed-size vs. sentence-aware chunking strategies using a local FAISS vector store, automated retrieval benchmarks, and LLM-judged evaluation metrics. |
-| **[`dynamo-log-report`](https://github.com/v-5868/dynamo-log-report)** | `JavaScript` · `Node.js` · `AWS` | Structured log reporting and operational analysis utility built for clean visibility and faster debugging. |
-| **[`complete-fmcc-react`](https://github.com/v-5868/complete-fmcc-react)** | `React` · `JavaScript` | Modular, component-driven frontend architecture designed for maintainability and responsive user workflows. |
+| **AI-Powered Blog Generator** *(2023 – 2024)* | `OpenAI GPT` · `RAG` · `MongoDB` · `PostgreSQL` | End-to-end LLM app with prompt engineering, GPT inference, RAG-style metadata enrichment to reduce hallucinations, output validation, and SEO/accuracy rubrics. |
+| **[`dynamo-log-report`](https://github.com/v-5868/dynamo-log-report)** | `JavaScript` · `Node.js` · `AWS` | Structured log reporting and operational analysis utility for clean visibility and debugging. |
+| **[`complete-fmcc-react`](https://github.com/v-5868/complete-fmcc-react)** | `React` · `JavaScript` | Modular, component-driven frontend architecture built for maintainable UI workflows. |
 
 ---
 
 ### Technical Stack
 
-| Domain | Tools & Technologies |
+| Domain | Technologies |
 | :--- | :--- |
-| **Languages** | `Python` · `TypeScript` · `JavaScript` · `Java` · `SQL` |
-| **Web & APIs** | `React` · `Node.js` · `REST APIs` · `Modular Architecture` |
-| **AI & Evaluation** | `RAG Pipelines` · `FAISS` · `LLM-as-a-Judge` · `Failure Pattern Analysis` · `AI Code Review` |
-| **Data & Databases** | `MongoDB` · `PostgreSQL` · `ETL / Data Pipelines` · `Strict Schema Validation` |
-| **DevOps & Infra** | `Docker` · `CI/CD Automation` · `Git & GitHub` · `Linux` |
-| **Core CS** | `Data Structures & Algorithms` · `Deterministic Testing` · `Competitive Programming (Codeforces)` |
+| **LLM & Agentic AI** | `LLM Evaluation` · `AI Agents` · `Agentic Workflows` · `Prompt Engineering` · `RAG` · `LangChain` · `LangGraph` · `RAGAS` · `Semantic Kernel` · `OpenAI GPT API` |
+| **ML & Data** | `Python` · `PyTorch` · `TensorFlow` · `Pandas` · `Apache Spark` · `Dataset Curation` · `Taxonomy Design` · `ETL` · `Data Quality Auditing` |
+| **Backend & APIs** | `Node.js` · `Express.js` · `REST APIs` · `Microservices` · `JWT` · `OAuth 2.0` · `Webhooks` · `Kafka` · `RabbitMQ` · `Redis` |
+| **Databases** | `PostgreSQL` · `MongoDB` · `SQL` · `Indexing` · `Query Optimization` · `Caching` |
+| **Cloud & DevOps** | `GCP` · `Microsoft Azure` · `Docker` · `Kubernetes` · `GitHub Actions` · `Jenkins` · `CI/CD` |
+| **Frontend** | `React.js` · `Redux` · `TypeScript` · `JavaScript` · `Angular` · `Vue` · `Tailwind CSS` |
+| **Languages** | `Python` · `JavaScript` · `TypeScript` · `Java` · `SQL` |
 
 ---
 
-### GitHub Activity
+### GitHub Stats
 
 <div align="center">
 
@@ -59,11 +71,12 @@
 
 ---
 
-### Education & Focus
+### Education
 
-- **B.Tech in Computer Science** — IEC College of Engineering & Technology
-- **Open to:** Remote Full-Stack, Backend, and Data Engineering roles · AI / LLM Evaluation & Code Review contracts · Open-source collaboration on RAG tooling and deterministic evaluation harnesses.
+**B.Tech, Computer Science** — IEC College of Engineering & Technology *(2017 – 2021)*
+
+---
 
 <div align="center">
-<sub>Clean architecture · Strict validation · Reproducible results</sub>
+<sub>India · Remote / Travel-Ready · Open to ML Engineering, LLM Evaluation & Full-Stack roles</sub>
 </div>
